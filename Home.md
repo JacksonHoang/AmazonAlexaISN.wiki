@@ -2,10 +2,17 @@
 
 This is the Wiki for Amazon Echo and Amazon Echo Show made for "It's Supernatural! Network" (ISN). No code will be displayed, but some minor snippets in pictures.
 
-Google Doc: <a href="https://drive.google.com/open?id=0B0j8oK1KpNmSaFN0bldWNVNpMWM">Link to the documentation.</a>
+## Google Doc: <a href="https://drive.google.com/open?id=0B0j8oK1KpNmSaFN0bldWNVNpMWM">Link to the documentation.</a> ##
+### Documentation Topics: ###
+* Requirement Discovery
+* Product Backlog
+* Sprint Planning and Goals
+* Scrum Meetings
+* Idea Proposal
+* Entire Scope of Project
 
 ## Purpose ##
-**Focus is upon the Product Owner’s Idea. This enables new ways via Alexa enabled devices for the company ISN to distribute their content to the worldwide audience.**
+**This enables new ways via Alexa enabled devices for the company ISN to distribute their content to the worldwide audience. Product Owner’s Idea:**
 * Amazon Alexa Skill to stream a HTTP Live Stream by just audio through Alexa enabled devices
 such as Amazon Echo for a company called “It’s Supernatural! Network.”
 * Amazon Alexa Skill to stream a HTTP Live Stream Video through Alexa enabled devices such as
