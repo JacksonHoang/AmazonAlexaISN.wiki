@@ -1,6 +1,6 @@
 # Welcome to the AmazonAlexaISN wiki! #
 
-This is the Wiki for Amazon Echo and Amazon Echo Show made for "It's Supernatural! Network" (ISN). No code will be displayed, but some minor snippets in pictures.
+This is the Wiki for Amazon Echo and Amazon Echo Show made for "It's Supernatural! Network" (ISN) and "Atmosphere for Healing" (AFH). No code will be displayed, but some minor snippets in pictures.
 
 ## Google Doc: <a href="https://drive.google.com/open?id=0B0j8oK1KpNmSaFN0bldWNVNpMWM">Link to the documentation.</a> ##
 ### Documentation Topics: ###
@@ -12,11 +12,11 @@ This is the Wiki for Amazon Echo and Amazon Echo Show made for "It's Supernatura
 * Entire Scope of Project
 
 ## Purpose ##
-**This enables new ways via Alexa enabled devices for the company ISN to distribute their content to the worldwide audience. Product Owner’s Idea:**
-* Amazon Alexa Skill to stream a HTTP Live Stream by just audio through Alexa enabled devices
-such as Amazon Echo for a company called “It’s Supernatural! Network.”
+**This enables new ways via Alexa enabled devices for the company ISN and AFH to distribute their content to the worldwide audience. Product Owner’s Idea:**
+* Amazon Alexa Skill to stream a HTTP Live Stream audio through Alexa enabled devices
+such as Amazon Echo.
 * Amazon Alexa Skill to stream a HTTP Live Stream Video through Alexa enabled devices such as
-Amazon Echo for a company called “It’s Supernatural! Network.”
+Amazon Echo Show.
 
 **Main Functional Requirements:**
 * The audio skill to function on Amazon Echo, Dot, and Echo Show
