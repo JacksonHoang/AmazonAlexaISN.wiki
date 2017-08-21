@@ -36,8 +36,8 @@ with our Product Owner.
 * Documented daily scrum meetings for organized development workflow.
 * Researched many things such as code for each part of the project, Amazon Alexa Skills, AWS Lambda Functions, and publishing on Amazon Developer Console.
 * Tested the project app on Amazon Echo and Echo Show
-*  **Amazon Echo skill for ISN approved and published 7/15/2017. Amazon Echo Show skill for ISN approved and published 8/9/2017**
-  * Gathered all documents and information for submission. This includes: license/rights, testing
+* **Amazon Echo skill for ISN approved and published 7/15/2017. Amazon Echo Show skill for ISN approved and published 8/9/2017**
+   * Gathered all documents and information for submission. This includes: license/rights, testing
 instructions, images and icons, descriptions, etc.
 * **The Published Skills (requires account):**
   * <a href="https://alexa.amazon.com/spa/index.html#skills/dp/B073HF3VMZ/?ref=skill_dsk_skb_sr_0">Amazon Echo skill</a>
