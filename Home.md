@@ -40,7 +40,7 @@ with our Product Owner.
    * Gathered all documents and information for submission. This includes: license/rights, testing
 instructions, images and icons, descriptions, etc.
 * **The Published Skills (requires account):**
-  * <a href="https://alexa.amazon.com/spa/index.html#skills/dp/B073HF3VMZ/?ref=skill_dsk_skb_sr_0">Amazon Echo skill</a>
-  * <a href="https://alexa.amazon.com/spa/index.html#skills/dp/B073HKBJ1W/?ref=skill_dsk_skb_sr_1">Amazon Echo Show skill<a/>
+  * <a href="https://alexa.amazon.com/spa/index.html#skills/dp/B073HF3VMZ/?ref=skill_dsk_skb_sr_0">ISN Amazon Echo skill</a>
+  * <a href="https://alexa.amazon.com/spa/index.html#skills/dp/B073HKBJ1W/?ref=skill_dsk_skb_sr_1">ISN Amazon Echo Show skill<a/>
 
 
