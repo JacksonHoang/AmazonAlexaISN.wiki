@@ -25,13 +25,15 @@ Amazon Echo for a company called “It’s Supernatural! Network.”
 * Type Custom Skill
 
 **Summary:**
+* Amazon Web Services Lambda Function for coding.
+* Amazon Developer Console for publishing.
 * Communicated with Product Owner to create requirements to develop project.
   * Had the ideal setting for developing applications from beginning to end, the continuous contact
 with our Product Owner.
 * Documented daily scrum meetings for organized development workflow.
 * Researched many things such as code for each part of the project, Amazon Alexa Skills, AWS Lambda Functions, and publishing on Amazon Developer Console.
 * Tested the project app on Amazon Echo and Echo Show
-* Submitted two skills to Amazon and approved on 7/15/2017 and 8/9/2017
+* Amazon Echo skill for ISN approved and published 7/15/2017. Amazon Echo Show skill for ISN approved and published 8/9/2017
   * Gathered all documents and information for submission. This includes: license/rights, testing
 instructions, images and icons, descriptions, etc.
 * **Skill location (requires account):**
