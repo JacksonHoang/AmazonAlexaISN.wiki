@@ -24,7 +24,7 @@ Amazon Echo for a company called “It’s Supernatural! Network.”
 * Operate by a HTTP Live Stream (HLS)
 * Type Custom Skill
 
-**Required Technology:**
+**Technology Used:**
 * Amazon Web Services Lambda Function for coding.
 * Amazon Developer Console for publishing.
 * Live Test Devices: 2016 Amazon Echo and 2017 Amazon Echo Show
